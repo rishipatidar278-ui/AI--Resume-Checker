@@ -1,0 +1,1 @@
+python,java,c++,sql,html,css,javascript,react,node,ai,ml,data analysis,cloud,aws,git,docker
